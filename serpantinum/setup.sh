@@ -20,11 +20,3 @@ mkdir -p ~/.tapes/bin
 ln -sf "$PWD"/* ~/.local/bin/
 
 cd ../.. && rm -rf setup.sh
-
-echo ""
-echo "serpantinum binaries are linked in ~/.tapes/bin"
-echo "add it to your PATH, for example:"
-echo ""
-echo "  bash/zsh:  export PATH=\"\$HOME/.tapes/bin:\$PATH\""
-echo "  fish:      fish_add_path ~/.tapes/bin"
-echo ""
