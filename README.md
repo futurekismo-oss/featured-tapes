@@ -27,6 +27,8 @@ tapes install-featured caelestia
 | **[Serpantinum](https://github.com/ilyamiro/serpantinum)** | `tapes install-featured serpantinum` |
 | **[Noctalia-Libre](https://github.com/futurekismo-oss/noctalia-libre)** | `tapes install-featured noctalia-libre` |
 
+> [!NOTE]
+> Some tapes like `serpantinum` use binaries. Make sure to have `~/.local/bin` in `$PATH`
 
 ----
 
@@ -71,7 +73,7 @@ Each enabled rice is seeded as a plain, writable copy into `~/.tapes/<name>` (wi
 
 ## Contributing
 
-Have a rice or dotfile setup you want to share with the community? Contributions are welcome! 
+Have a rice or dotfile setup you want to share with the community? Contributions are welcome!
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request to learn about:
 - Required directory structure
