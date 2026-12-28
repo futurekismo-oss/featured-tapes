@@ -55,7 +55,7 @@ Notes:
 `setup.sh` runs on the user's machine, so keep it boring.
 
 - **Everything stays inside the tape's own folder (`~/.tapes/<tape>`).** Do not write, move or delete anything outside it, with one exception: binaries, see below. Do not touch `~/.config` yourself; tapes links the config when the tape is inserted.
-- **Binaries go in `~/.tapes/bin`.** If your tape ships executables, symlink them into `~/.tapes/bin` (create it with `mkdir -p`). Do not link or move files to `~/.local/bin`, `/usr/local/...` or any other place outside the tape's folder.
+- **Binaries go in `~/.local/bin`.** If your tape ships executables, symlink them into `~/.local/bin` (create it with `mkdir -p`). Do not link or move files to `/usr/local/...` or any other place outside the tape's folder.
 - **No `sudo`** and no system-wide installs. List what is needed in `dependencies` so the user can install it themselves.
 - **No emojis** in the script or its output.
 - Start with `set -u` (or stricter).
