@@ -17,7 +17,7 @@ curl -fsSL https://github.com/ilyamiro/serpantinum-audio/releases/download/v0.4.
 curl -fsSL https://github.com/ilyamiro/serpantinum-gamma/releases/download/v0.7.0/serpantinum-gamma-0.7.0-x86_64-linux.tar.gz | tar -xz --strip-components=2 usr/bin
 
 mkdir -p ~/.tapes/bin
-ln -sf "$PWD"/* ~/.tapes/bin/
+ln -sf "$PWD"/* ~/.local/bin/
 
 cd ../.. && rm -rf setup.sh
 
